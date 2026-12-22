@@ -1,0 +1,4 @@
+sample,seconds,alerts,health_check_file_alerts,precision
+diagnostic,155,1126,1026,counted
+idle_before,120,640,,approximate
+idle_after,120,21,,counted
